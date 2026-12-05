@@ -1,6 +1,13 @@
 # placement-ztcg-internship
 Security lab: secret scanning, a security policy and fake security logs.
 
+## What this does
+- Blocks `.env` files, private keys and bearer tokens before commit (Gitleaks)
+- Explains how to report security problems ([SECURITY.md](SECURITY.md))
+- Creates fake logs for practice (`scripts/generate_logs.py`)
+
+Tested on Ubuntu (AWS EC2)
+
 ## Setup
 ```bash
 git clone https://github.com/Jawairia-DevOps/placement-ztcg-internship.git
