@@ -1,0 +1,19 @@
+title = "Lab secret scan"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "env-file"
+description = "Do not commit .env files"
+path = '''(^|/)\.env(\.(local|dev|prod))?$'''
+
+[[rules]]
+id = "pem-private-key"
+description = "Private key"
+regex = '''-----BEGIN [A-Z ]*PRIVATE KEY-----'''
+
+[[rules]]
+id = "bearer-token"
+description = "Bearer token"
+regex = '''(?i)bearer\s+[a-z0-9._~+/=-]{20,}'''
